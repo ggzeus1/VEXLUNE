@@ -1,0 +1,17 @@
+Vexlune/.env
+Vexlune/config.json
+Vexlune/config.*.json
+Vexlune/*.bak*
+Vexlune/node_modules/
+VEXLUNE-baslangic-paketi.zip
+
+# Local backup files
+Vexlune/*.backup
+Vexlune/*.bak*
+Vexlune/*.global-backup-*
+Vexlune/src/index.*-yedek*.js
+Vexlune/src/index.*-oncesi*.js
+Vexlune/deploy-commands.*.js
+Vexlune/.gitignore.backup
+
+.gitignore.backup-*

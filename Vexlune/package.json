@@ -1,0 +1,20 @@
+{
+  "name": "vexlune-discord-bot",
+  "version": "1.0.0",
+  "description": "Vexlune Discord bot starter",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "@img/sharp-wasm32": "^0.35.6",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7",
+    "sharp": "^0.35.6"
+  }
+}
